@@ -1,0 +1,54 @@
+.Entete{
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 20px 40px;
+border-bottom: 1px solid #eaeaea;
+background-color: white;
+color:rgb(16, 91, 20) ;
+}
+
+.btn-publier{
+    padding: 10px 20px;
+    border-radius: 10px;
+    background-color: rgb(16, 91, 20);
+    color: white;
+    border-color:rgb(16, 91, 20) ;
+}
+.partie{
+    display: flex;
+    padding: 20px 50px;
+    gap: 300px;
+    border-radius:10px;
+    background-color: rgb(244, 254, 251);
+    color:rgb(16, 91, 20)  ;
+}
+
+.btn-loger{
+    padding: 10px 20px;
+    border-radius: 10px;
+    background-color: rgb(16, 91, 20);
+    color: white;
+    border-color:rgb(16, 91, 20) ;   
+}
+ .photo img{
+    border-radius: 15px;
+ }
+
+ .rechercher{
+    display:  flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    background-color: white; 
+    color: rgb(7, 57, 9) ;
+ }
+
+ .btn-rechercher{
+    padding: 10px 20px;
+    border-radius: 10px;
+    background-color: rgb(16, 91, 20);
+    color: white;
+    border-color:rgb(16, 91, 20) ; 
+    
+ }
+ 
