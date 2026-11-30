@@ -51,4 +51,140 @@ color:rgb(16, 91, 20) ;
     border-color:rgb(16, 91, 20) ; 
     
  }
- 
+ .choix{
+    display: flex;
+   gap: 30px;
+   background-color: rgb(244, 254, 251);
+ }
+ .chambre{
+    background-color: rgba(168, 234, 183, 0.5);
+    padding: 10px 20px;
+    border-radius: 5px;
+    border-color: rgb(69, 241, 109, 0.5);
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+ }
+ .chambre:hover{
+    background-color:rgb(16, 91, 20);
+    color: #ffffff;
+    border-color:rgb(16, 91, 20);
+ }
+ .chambre:active {
+    transform: scale(0.95);
+ }
+
+ .proposition{
+    background-color: rgb(244, 254, 251) ;
+   padding: 20px;
+   display: grid;
+   grid-template-columns: repeat(3, 1fr);
+   gap: 20px;
+   max-width: 1200px;
+   margin: 0 auto;
+ }
+
+.chambre1{
+    background-color: white;
+    border-radius: 25px;
+}
+.chambre1 img{
+border-radius: 15px;    
+}
+.chambre1:hover{
+    background-color:rgb(231, 250, 231);
+    color: rgb(16, 91, 20);
+    border-color:rgb(16, 91, 20);
+ }
+.chambre1:active {
+    transform: scale(0.95);
+ }
+
+.studio{
+    background-color: white;
+    border-radius: 25px;
+  width: 400px;
+}
+.studio img{
+    border-radius: 15px;
+}
+ .studio:hover{
+    background-color:rgb(231, 250, 231);
+    color: rgb(16, 91, 20);
+    border-color:rgb(16, 91, 20);
+ }
+.studio:active {
+    transform: scale(0.95);
+ }
+
+
+.app{
+    background-color: white;
+    border-radius: 25px; 
+}
+.app img{
+    border-radius: 15px;
+}
+ .app:hover{
+    background-color:rgb(231, 250, 231);
+    color: rgb(16, 91, 20);
+    border-color:rgb(16, 91, 20);
+ }
+ .app:active {
+    transform: scale(0.95);
+ }
+
+
+.titre{
+    background-color: rgb(244, 254, 251); 
+}
+
+.fin{
+    background-color: rgb(11, 66, 14) ;
+    color: white;
+    border-radius: 20px;
+    height: 200px;
+    width: 95%;
+}
+
+.fins{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+.num{
+    color: greenyellow;
+}
+
+h1{
+    padding: 25px;
+}
+
+footer{
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+    color: rgb(11, 66, 14) ;
+}
+ .btn-dispo{
+    background-color: rgba(168, 234, 183, 0.5);
+    padding: 5px 10px;
+    border-radius: 35px;
+    border-color: rgb(69, 241, 109, 0.5);
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+ }
+ .btn-dispo:hover{
+    background-color:rgb(16, 91, 20);
+    color: #ffffff;
+    border-color:rgb(16, 91, 20);
+ }
+ .btn-dispo:active {
+    transform: scale(0.95);
+ }
+.ppp{
+    display: flex;
+    justify-content: space-between;
+}
+
